@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галерея котов</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="gallery-container">
+        <h1 class="gallery-container__title">Галерея случайных котов</h1>
+
+        <div class="gallery-controls">
+            <button id="load-cats-btn" class="button button_primary">
+                Загрузить котов!
+            </button>
+        </div>
+
+        <div id="cats-gallery" class="gallery-grid">
+        </div>
+
+        <div id="loader" class="loader">
+            <div class="loader__spinner"></div>
+            <p class="loader__text">Загружаем котов...</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
